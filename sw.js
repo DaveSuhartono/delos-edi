@@ -3,7 +3,7 @@
  * without a signal; EDI itself (script.google.com) is never cached and always loads live.
  * Change CACHE when the launcher's files change, so phones drop the old copy.
  */
-const CACHE = 'edi-launcher-v3'; // v3: the opening bar with a percentage instead of the gears
+const CACHE = 'edi-launcher-v4'; // v4: iPhone steps and "Salin link" for other browsers
 const FILES = ['./', 'index.html', 'launcher.css', 'launcher.js', 'manifest.webmanifest',
   'edi-app-icon.png', 'edi-app-icon-512.png'];
 
