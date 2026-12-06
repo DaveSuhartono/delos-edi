@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Delos Engineering Data Input",
   "short_name": "Delos EDI",
-  "description": "Input data perawatan kincir (Log Kincir) ke sheet Engineering Data Input.",
+  "description": "Input data perawatan aset teknik ke sheet Engineering Data Input.",
   "lang": "id",
   "start_url": "./",
   "scope": "./",
